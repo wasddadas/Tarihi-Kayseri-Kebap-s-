@@ -1,0 +1,15 @@
+{
+  "name": "Tarihi Kayseri Kebapçısı",
+  "short_name": "KayseriKebap",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#d4af37",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/706/706164.png",
+      "sizes": "512x512",
+      "type": "image/png"
+}
+  ]
+}
